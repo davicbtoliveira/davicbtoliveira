@@ -11,8 +11,8 @@ I'm Davi, I build and maintain software.
 
 #### ⛏️ What I've been working on
 
+- [he4rt/heartdevs.com](https://github.com/he4rt/heartdevs.com) - Plataforma da HeartDevs
 - [davicbtoliveira/spotui](https://github.com/davicbtoliveira/spotui) - A zero configuration Spotify client for the terminal.
-- [davicbtoliveira/TermKeep](https://github.com/davicbtoliveira/TermKeep) - Self-hosted zero-knowledge password vault for the terminal
 - [davicbtoliveira/portfolio](https://github.com/davicbtoliveira/portfolio) - My portfolio 🌐
 
 
