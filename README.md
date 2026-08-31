@@ -11,9 +11,9 @@ I'm Davi, I build and maintain software.
 
 #### ⛏️ What I've been working on
 
+- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) - Release engineering, simplified
 - [he4rt/heartdevs.com](https://github.com/he4rt/heartdevs.com) - Plataforma da HeartDevs
 - [davicbtoliveira/spotui](https://github.com/davicbtoliveira/spotui) - A zero configuration Spotify client for the terminal.
-- [davicbtoliveira/portfolio](https://github.com/davicbtoliveira/portfolio) - My portfolio 🌐
 
 
 #### 📥 Where you can reach me
