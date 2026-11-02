@@ -11,9 +11,9 @@ I'm Davi, I build and maintain software.
 
 #### ⛏️ What I've been working on
 
+- [geovannewashington/ytwatch](https://github.com/geovannewashington/ytwatch) - Search YouTube from your terminal. Watch on purpose 🍂
 - [davicbtoliveira/dcbto.com.br](https://github.com/davicbtoliveira/dcbto.com.br) - My personal site — a single static page served by Cloudflare Workers.
 - [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) - Release engineering, simplified
-- [he4rt/heartdevs.com](https://github.com/he4rt/heartdevs.com) - Plataforma da HeartDevs
 
 
 #### 📥 Where you can reach me
