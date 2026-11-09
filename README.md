@@ -11,7 +11,7 @@ I'm Davi, I build and maintain software.
 
 #### ⛏️ What I've been working on
 
-- [geovannewashington/ytwatch](https://github.com/geovannewashington/ytwatch) - Search YouTube from your terminal. Watch on purpose 🍂
+- [geovannewashington/ytwatch](https://github.com/geovannewashington/ytwatch) - A terminal YouTube search that opens videos in mpv, and leaves the feed out 🌊
 - [davicbtoliveira/dcbto.com.br](https://github.com/davicbtoliveira/dcbto.com.br) - My personal site — a single static page served by Cloudflare Workers.
 - [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) - Release engineering, simplified
 
